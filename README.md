@@ -2,6 +2,8 @@
 
 A secure MCP server that allows AI to translate database content from English to German directly in your live database.
 
+📚 **[Full Documentation](./DOCUMENTATION.md)** - Complete guide with architecture, security details, and deployment instructions
+
 ## Security Features
 
 - **Read-only by default**: Only SELECT and UPDATE permissions on specific columns
@@ -80,6 +82,14 @@ AI: [Uses get_translation_items to fetch products]
 AI: [Translates each item]
 AI: [Uses bulk_update_translations to save all translations]
 ```
+
+## Documentation
+
+- 📖 **[Complete Documentation](./DOCUMENTATION.md)** - In-depth technical guide
+- 🏗️ **[Architecture Overview](./DOCUMENTATION.md#architecture)** - System design and components  
+- 🔒 **[Security Model](./DOCUMENTATION.md#security-model)** - Security layers and protections
+- 🚀 **[Deployment Guide](./DOCUMENTATION.md#deployment-guide)** - Production setup instructions
+- 🔧 **[Troubleshooting](./DOCUMENTATION.md#troubleshooting)** - Common issues and solutions
 
 ## Security Checklist
 
