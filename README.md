@@ -91,15 +91,6 @@ AI: [Uses bulk_update_translations to save all translations]
 - 🚀 **[Deployment Guide](./DOCUMENTATION.md#deployment-guide)** - Production setup instructions
 - 🔧 **[Troubleshooting](./DOCUMENTATION.md#troubleshooting)** - Common issues and solutions
 
-## Security Checklist
-
-- [ ] Use strong database password
-- [ ] Enable SSL for remote connections
-- [ ] Restrict database user to specific IP if possible
-- [ ] Regularly review audit logs
-- [ ] Test with read-only user first
-- [ ] Backup database before bulk translations
-- [ ] Monitor connection pool usage
 
 ## Monitoring
 
