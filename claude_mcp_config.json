@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "translation-server": {
+      "command": "node",
+      "args": ["dist/index.js"],
+      "cwd": "/path/to/translatemcp",
+      "env": {
+        "DB_HOST": "your-server.com",
+        "DB_PORT": "3306",
+        "DB_USER": "mcp_translator",
+        "DB_PASSWORD": "your_secure_password",
+        "DB_NAME": "your_database",
+        "DB_SSL": "true",
+        "ALLOWED_TABLES": "{\"products\":{\"translatableColumns\":[\"german_title\",\"german_description\"]},\"categories\":{\"translatableColumns\":[\"german_name\"]}}"
+      }
+    }
+  }
+}

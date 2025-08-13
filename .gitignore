@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+translation-audit.log
+.vscode/
+*.swp
+*.swo
+*~
+.idea/

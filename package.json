@@ -1,0 +1,29 @@
+{
+  "name": "translation-mcp-server",
+  "version": "1.0.0",
+  "description": "Secure MCP server for database translation",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "mysql2": "^3.9.0",
+    "dotenv": "^16.4.0",
+    "winston": "^3.11.0",
+    "zod": "^3.22.0",
+    "node-cache": "^5.1.2",
+    "express-rate-limit": "^7.1.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.0",
+    "tsx": "^4.7.0",
+    "@types/jest": "^29.5.0",
+    "jest": "^29.7.0"
+  }
+}
